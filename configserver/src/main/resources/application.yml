@@ -7,6 +7,6 @@ spring:
     config:
       server:
         native:
-          search-locations: file:///C:\Projects\ecom-microservice\configserver\src\main\resources\config
+          search-locations: file:///C:\Users\Prakki Khyathi\Documents\GitHub\ecom-microservice\configserver\src\main\resources\config
 server:
   port: 8888
